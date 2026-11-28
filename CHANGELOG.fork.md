@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.39.2](https://github.com/iExalt/paseo/compare/paseo-v0.39.1...paseo-v0.39.2) (2026-11-28)
+
+
+### Bug Fixes
+
+* **release:** restore Android grammars and reuse signed macOS zstd ([#657](https://github.com/iExalt/paseo/issues/657)) ([4ffbd58](https://github.com/iExalt/paseo/commit/4ffbd5805d296313747e4ce940796f7c7251e429))
+
 ## [0.39.1](https://github.com/iExalt/paseo/compare/paseo-v0.39.0...paseo-v0.39.1) (2026-11-28)
 
 
